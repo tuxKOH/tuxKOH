@@ -32,13 +32,13 @@
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tuxKOH&layout=compact&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff&hide_border=true" alt="Top Langs">
+  <img src="https://gh-stats.com/api/top-langs?username=tuxKOH&layout=compact&bg_color=0d1117&text_color=c9d1d9&title_color=58a6ff&hide_border=true" alt="Top Langs">
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tuxKOH&show_icons=true&count_private=true&hide_title=true&bg_color=0d1117&text_color=c9d1d9&icon_color=58a6ff&title_color=ffffff&hide=prs" alt="GitHub Stats">
+  <img src="https://gh-stats.com/api?username=tuxKOH&show_icons=true&count_private=true&hide_title=true&bg_color=0d1117&text_color=c9d1d9&icon_color=58a6ff&title_color=ffffff&hide=prs" alt="GitHub Stats">
 </div>
 
 ---
